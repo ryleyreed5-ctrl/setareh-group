@@ -229,3 +229,4 @@ textarea{min-height:120px;resize:vertical}
 @media (max-width:760px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>div:first-child{grid-column:1/-1}}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.fell.go .tree,.fell.go .dust circle,.fell.go .chip{animation:none}}
+.region.wide{grid-column:1/-1}
