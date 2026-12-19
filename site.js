@@ -13,7 +13,7 @@
       if(form.dataset.live&&n&&p){return;}
       e.preventDefault();
       msg.hidden=false;
-      msg.textContent=(!n||!p)?'Add your name and phone so we can reach you.':'This is a preview, so nothing was sent. Once the site is live, this request goes straight to the Setare Trees office.';
+      msg.textContent=(!n||!p)?'Add your name and phone so we can reach you.':'This is a preview, so nothing was sent. Once the site is live, this request goes straight to the Setareh Group office.';
     });
   }
   document.querySelectorAll('.menu nav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
